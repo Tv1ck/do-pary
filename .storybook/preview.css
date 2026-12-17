@@ -1,0 +1,25 @@
+/* Темне тло каталогу. Зразки показують кольори застосунку. */
+body.sb-show-main {
+  background: #181c23;
+  min-height: 100vh;
+}
+#storybook-root {
+  max-width: 860px;
+  margin: auto;
+}
+#storybook-root:has(.field, nav, .schedule, .dial, .notice, h1),
+#storybook-root:not(:has(button, input, .card, .notice, .dial)) {
+  background: var(--background);
+  padding: 24px;
+  border-radius: var(--radius);
+  isolation: isolate;
+}
+.button-states {
+  color: #f0f4fa;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 24px;
+  margin: 32px auto;
+  max-width: 540px;
+}

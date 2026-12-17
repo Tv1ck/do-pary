@@ -1,0 +1,30 @@
+{
+  "name": "do-pary",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "storybook": "storybook dev -p 6006 --no-open",
+    "build-storybook": "storybook build",
+    "test": "node --test tests/plan.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.2.5",
+    "lucide-react": "^0.545.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "10.6.10",
+    "@vitejs/plugin-react": "6.3.1",
+    "storybook": "10.6.10",
+    "vite": "8.4.4"
+  },
+  "overrides": {
+    "esbuild": "0.28.2",
+    "glob": "15.0.5",
+    "minimatch": "11.0.13"
+  }
+}
